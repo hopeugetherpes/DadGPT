@@ -27,6 +27,8 @@ overrides:
   browserslist: 4.28.7
   'js-yaml@4.1.1': 4.3.2
   'source-map-js@<1.2.2': 1.2.2
+  'semver@>=6.0.0 <6.3.2': 6.3.2
+  'semver@>=7.0.0 <7.8.6': 7.8.6
   'zod@<4.6.6': 4.6.6
   # Preserve the callable CommonJS API for ESLint's minimatch v3 consumers.
   'minimatch@<4': file:./vendor/minimatch-compat
